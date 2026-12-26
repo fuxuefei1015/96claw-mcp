@@ -1,6 +1,6 @@
 # 96Claw · TruthToll Live AI Data, OpenAI x402 Gateway & Web3 Risk Hub
 
-[![Live Console](https://img.shields.io/badge/Live_Console-96claw.com-10b981)](https://96claw.com)
+[![Live Console](https://img.shields.io/badge/Live_Console-96claw.com-10b981)](https://96claw.com) [![Botpolis MCP Check](https://botpolis.ai/check/badge/com.96claw/truthtoll-mcp.svg)](https://botpolis.ai/mcp-servers/com.96claw/truthtoll-mcp?ref=mcp-badge)
 [![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-com.96claw%2Ftruthtoll--mcp-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=96claw)
 [![402index Verified](https://img.shields.io/badge/402index.io-15_Verified_Endpoints-16a34a)](https://402index.io)
 [![OpenAI Gateway](https://img.shields.io/badge/OpenAI_Gateway-v1%2Fchat%2Fcompletions-8b5cf6)](https://96claw.com/v1/models)
