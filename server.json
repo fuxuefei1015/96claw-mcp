@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.96claw/truthtoll-mcp",
+  "description": "Pay-per-call live Polymarket/Kalshi arbitrage, DexScreener+GoPlus DeFi security audit, crypto macro sentiment, wallet audit, and clean web extraction settled in Base Mainnet USDC.",
+  "version": "3.0.0",
+  "repository": {
+    "url": "https://github.com/fuxuefei1015/96claw-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://96claw.com/mcp"
+    }
+  ]
+}
