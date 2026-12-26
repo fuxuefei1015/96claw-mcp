@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      mcpRemoteUrl:
+        type: string
+        default: "https://96claw.com/mcp"
+        description: "96Claw TruthToll remote MCP endpoint"
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["mcp-bridge.mjs"],
+      env: {
+        MCP_REMOTE_URL: config.mcpRemoteUrl || "https://96claw.com/mcp"
+      }
+    })
