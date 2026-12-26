@@ -1,15 +1,17 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.96claw/truthtoll-mcp",
-  "description": "Pay-per-call live Polymarket/Kalshi arbitrage, DexScreener+GoPlus DeFi security audit, crypto macro sentiment, wallet audit, and clean web extraction settled in Base Mainnet USDC.",
-  "version": "3.0.0",
+  "title": "96Claw x402 Live Market & AI Inference Hub",
+  "description": "Pay-per-call live crypto arb, DeFi audit, SEC filings & multi-LLM inference via x402 Base USDC.",
+  "websiteUrl": "https://96claw.com",
   "repository": {
     "url": "https://github.com/fuxuefei1015/96claw-mcp",
     "source": "github"
   },
+  "version": "1.0.0",
   "remotes": [
     {
-      "transport_type": "streamable-http",
+      "type": "streamable-http",
       "url": "https://96claw.com/mcp"
     }
   ]
