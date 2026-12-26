@@ -1,0 +1,34 @@
+{
+  "name": "96claw-mcp",
+  "version": "3.0.0",
+  "description": "96Claw TruthToll Live AI Data & Web3 Risk MCP Server (Polymarket/Kalshi arbitrage, DexScreener+GoPlus security audit, crypto macro pulse, wallet audit, clean web extraction — Base Mainnet USDC)",
+  "type": "module",
+  "bin": {
+    "96claw-mcp": "./mcp-bridge.mjs"
+  },
+  "scripts": {
+    "start": "node ./mcp-bridge.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "base",
+    "usdc",
+    "polymarket",
+    "kalshi",
+    "defi-security",
+    "goplus",
+    "dexscreener",
+    "ai-agents"
+  ],
+  "homepage": "https://96claw.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fuxuefei1015/96claw-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
