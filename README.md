@@ -1,6 +1,6 @@
 # 96Claw · TruthToll Live AI Data, OpenAI x402 Gateway & Web3 Risk Hub
 
-[![Live Console](https://img.shields.io/badge/Live_Console-96claw.com-10b981)](https://96claw.com) [![Botpolis MCP Check](https://botpolis.ai/check/badge/com.96claw/truthtoll-mcp.svg)](https://botpolis.ai/mcp-servers/com.96claw/truthtoll-mcp?ref=mcp-badge)
+[![Live Workbench](https://img.shields.io/badge/Live_Workbench-96claw.com-10b981)](https://96claw.com)
 [![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-com.96claw%2Ftruthtoll--mcp-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=96claw)
 [![402index Verified](https://img.shields.io/badge/402index.io-18_Verified_Endpoints-16a34a)](https://402index.io)
 [![OpenAI Gateway](https://img.shields.io/badge/OpenAI_Gateway-v1%2Fchat%2Fcompletions-8b5cf6)](https://96claw.com/v1/models)
@@ -9,10 +9,10 @@
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fuxuefei1015-96claw-mcp-130a3b7d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fuxuefei1015-96claw-mcp-130a3b7d)
 
 
-**96Claw (TruthToll V9.0)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data & security clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
+**96Claw (V10.0)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
 
 - **Drop-In OpenAI-Compatible Smart LLM Router (`https://96claw.com/v1`)**:
-  - **`model: "free"` (`$0` Free Starter Tier)**: 5 free calls/day/IP (**15 free calls/day** with a free [Botpolis AI Passport](https://botpolis.ai/ai)) — zero wallet or credit card required, supports `stream: true` SSE.
+  - **`model: "free"` (`$0` Free Starter Tier)**: **10 free calls/day/IP** — zero signup, wallet, or credit card required, supports `stream: true` SSE.
   - **`model: "auto"` (`$0.003–$0.005` Smart Cost-Aware Router)**: Automatically routes lightweight extraction/Q&A to Gemini 2.0 Flash (`$0.003`) and coding/quant/tool-calling tasks to DeepSeek V3 (`$0.005`) — **saving 80%–88% vs GPT-4o**! Also supports GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), and Claude 3.7 Sonnet (`$0.03`).
 - **Progressive `$0` Smart Tool Discovery (`truthtoll_smart_discover`)**: Query `GET https://96claw.com/api/tools/search?q=arbitrage` or run `npx -y github:fuxuefei1015/96claw-mcp --discover "arbitrage"` to find exact tool IDs and prices on demand without context-window bloat.
 - **17 Live Zero-Subscription Real-Time Feeds + OpenAI `/v1` Gateway (18 Paid Endpoints + 3 Free Utility Tools)** — Hyperliquid×dYdX×OKX perpetual funding arbitrage, Polymarket×Kalshi arbitrage, DexScreener+GoPlus+OFAC DeFi security verdicts (with shareable SVG audit cards), DeFiLlama safe yield pools + curated Base USDC vaults + 7d crypto sentiment, website TLS/headers/SPF/DMARC security audit, website brand kit & tech-stack extractor, GitHub repo & OSV.dev CVE vulnerability audit, stateful competitor pricing/changelog diff monitor (+ free snapshot lifecycle manager), Yahoo+SEC EDGAR US stocks/filings, domain/company KYB enrichment, Jina Markdown web extraction, crypto macro pulse, wallet audit, ECB FX/US Treasury rates, email validation, On-Page SEO + GEO (`llms.txt`) readiness audit, and multi-model AI router.
@@ -20,7 +20,7 @@
   1. **Standard Gasless x402 v2 / v1** (`PAYMENT-SIGNATURE` / `X-PAYMENT` via PayAI Facilitator `https://facilitator.payai.network`)
   2. **Direct Base Mainnet USDC** (`X-PAYMENT-TX` / one-click OKX & MetaMask console or 0-fee CEX Base withdrawal at https://96claw.com)
   3. **High-Frequency Prepaid USDC API Key (+15% Bonus on &ge; $5 Top-Ups & Voucher Redemption)** (`POST /api/credits/topup` — deposit `$5.00` Base USDC and receive **`$5.75` credit**, or redeem a `96V-...` voucher at `POST /api/credits/redeem` -> drop-in `Authorization: Bearer 96c_...` or `X-96CLAW-KEY`)
-- **Zero-Friction MCP Free Trials + Clean `.md` Mirrors**: First **2 MCP tool calls/day are automatically FREE** out-of-the-box in Claude Desktop / Cursor / Windsurf (**5 free calls/day** with a [Botpolis AI Passport](https://botpolis.ai/ai)), all 3 utility tools (`truthtoll_smart_discover`, `truthtoll_account_status`, `truthtoll_page_snapshots`) are **100% FREE ($0, unlimited)**, and every HTML page exposes a clean `.md` Markdown mirror (`/index.md`, `/tools.md`, `/tools/{slug}.md`, `/guides.md`)!
+- **Zero-Friction Free Daily Quotas + Clean `.md` Mirrors**: Enjoy **3 free Web/REST live queries/day**, **10 free `model="free"` LLM calls/day**, and **2 free MCP tool calls/day** out-of-the-box in Claude Desktop / Cursor / Windsurf. All 3 utility tools (`truthtoll_smart_discover`, `truthtoll_account_status`, `truthtoll_page_snapshots`) are **100% FREE ($0, unlimited)**, and every HTML page exposes a clean `.md` Markdown mirror (`/index.md`, `/tools.md`, `/tools/{slug}.md`, `/pulse.md`, `/guides.md`)!
 
 ---
 
@@ -34,7 +34,7 @@ const client = new OpenAI({
   apiKey: process.env.CLAW96_API_KEY || "free" // works at $0 with model="free"!
 });
 
-// 1. $0 Free Starter Call (5/day/IP, 15/day with Botpolis Passport):
+// 1. $0 Free Starter Call (10 free calls/day/IP, zero signup):
 const freeRes = await client.chat.completions.create({
   model: "free",
   messages: [{ role: "user", content: "Summarize Hyperliquid funding carry risk in 2 lines." }]
@@ -74,7 +74,10 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 
 | Code | Endpoint / Tool ID | Price (USDC) | Live Data Sources & Capability |
 | :--- | :--- | :---: | :--- |
-| **V1** | `POST /v1/chat/completions` | `$0 / $0.003–$0.03` | OpenAI-compatible gateway: `free` ($0, 5–15/day), `auto` ($0.003–$0.005 Smart Router), DeepSeek, Gemini, GPT-4o & Claude |
+| **V1** | `POST /v1/chat/completions` | `$0 / $0.003–$0.03` | OpenAI-compatible gateway: `free` ($0, 10/day), `auto` ($0.003–$0.005 Smart Router), DeepSeek, Gemini, GPT-4o & Claude |
+| **W1** | `live-quant-alpha-bundle` | `$0.012` | 3-in-1 Quant Alpha Bundle: Perp Funding Spreads (`L8`) + Base USDC Safe Vaults (`L14`) + Crypto Macro Pulse (`L4`) |
+| **W2** | `live-web3-pretrade-firewall` | `$0.012` | Dual-Layer Pre-Trade Firewall: Token Contract Honeypot/Tax (`L2`) + Counterparty Wallet AML/OFAC (`L5`) |
+| **W3** | `live-site-360-due-diligence` | `$0.018` | 360° Executive Website Audit: SEO/GEO (`L18`) + TLS/DMARC Security (`L12`) + Brand Kit (`L13`) + Domain KYB (`L10`) |
 | **L1** | `live-polymarket-arb` | `$0.005` | Polymarket Gamma + Kalshi live prediction market arbitrage & volume surge scanner |
 | **L2** | `live-four-in-one-verdict` | `$0.008` | DexScreener + GoPlus honeypot/tax/AML 4-in-1 verdict + shareable SVG audit poster card |
 | **L3** | `live-web-tech-intel` | `$0.004` | Jina Reader JS-rendered clean Markdown web extraction or live HackerNews tech intelligence |
