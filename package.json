@@ -1,7 +1,7 @@
 {
   "name": "96claw-mcp",
-  "version": "3.2.0",
-  "description": "96Claw TruthToll Live AI Data, Smart OpenAI /v1 Router ($0 Free Tier + Auto Cost Saver) & Web3/Web Security MCP Server (18 pay-per-call Base USDC endpoints + 3 free utility tools)",
+  "version": "3.3.0",
+  "description": "96Claw Live AI Data, 3 Executive Workflow Bundles, Smart OpenAI /v1 Router ($0 Free Tier + Auto Cost Saver) & Web3/Web Security MCP Server (21 pay-per-call Base USDC endpoints + 3 free utility tools)",
   "type": "module",
   "bin": {
     "96claw-mcp": "./mcp-bridge.mjs"
