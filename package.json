@@ -1,11 +1,21 @@
 {
   "name": "96claw-mcp",
-  "version": "3.1.0",
-  "description": "96Claw TruthToll Live AI Data, OpenAI /v1 Gateway & Web3/Web Security MCP Server (18 pay-per-call Base USDC endpoints + 2 free utility tools + 3 open-source agent/CLI templates)",
+  "version": "3.2.0",
+  "description": "96Claw TruthToll Live AI Data, Smart OpenAI /v1 Router ($0 Free Tier + Auto Cost Saver) & Web3/Web Security MCP Server (18 pay-per-call Base USDC endpoints + 3 free utility tools)",
   "type": "module",
   "bin": {
     "96claw-mcp": "./mcp-bridge.mjs"
   },
+  "files": [
+    "mcp-bridge.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "skills",
+    "examples"
+  ],
   "scripts": {
     "start": "node ./mcp-bridge.mjs"
   },
@@ -13,13 +23,14 @@
     "mcp",
     "model-context-protocol",
     "x402",
+    "openai-compatible",
+    "llm-router",
     "base",
     "usdc",
+    "hyperliquid",
     "polymarket",
-    "kalshi",
     "defi-security",
-    "goplus",
-    "dexscreener",
+    "geo",
     "ai-agents"
   ],
   "homepage": "https://96claw.com",
