@@ -17,7 +17,8 @@
   1. **Standard Gasless x402 v2 / v1** (`PAYMENT-SIGNATURE` / `X-PAYMENT` via PayAI Facilitator `https://facilitator.payai.network`)
   2. **Direct Base Mainnet USDC** (`X-PAYMENT-TX` / one-click OKX & MetaMask console at https://96claw.com)
   3. **High-Frequency Prepaid USDC API Key** (`POST /api/credits/topup` -> drop-in `Authorization: Bearer 96c_...` for OpenAI SDKs or `X-96CLAW-KEY`)
-- **Daily Free Live Trial**: `POST https://96claw.com/api/trial/invoke/{toolId}` (1 free live query/day/IP).
+- **Zero-Friction MCP Free Trials**: First **2 MCP tool calls/day are automatically FREE** out-of-the-box in Claude Desktop / Cursor / Windsurf (**5 free calls/day** with a verified [Botpolis AI Passport](https://botpolis.ai/ai))! Also `POST https://96claw.com/api/trial/invoke/{toolId}`.
+- **Full OpenAI `stream: true` SSE Support**: `POST https://96claw.com/v1/chat/completions` supports real-time token streaming for Cursor, Cline, Continue, LangChain & OpenAI SDKs.
 
 ---
 
