@@ -1,7 +1,7 @@
 {
   "name": "96claw-mcp",
-  "version": "3.0.0",
-  "description": "96Claw TruthToll Live AI Data & Web3 Risk MCP Server (Polymarket/Kalshi arbitrage, DexScreener+GoPlus security audit, crypto macro pulse, wallet audit, clean web extraction — Base Mainnet USDC)",
+  "version": "3.1.0",
+  "description": "96Claw TruthToll Live AI Data, OpenAI /v1 Gateway & Web3/Web Security MCP Server (18 pay-per-call Base USDC endpoints + 2 free utility tools + 3 open-source agent/CLI templates)",
   "type": "module",
   "bin": {
     "96claw-mcp": "./mcp-bridge.mjs"

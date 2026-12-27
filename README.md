@@ -9,16 +9,15 @@
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fuxuefei1015-96claw-mcp-130a3b7d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fuxuefei1015-96claw-mcp-130a3b7d)
 
 
-**96Claw (TruthToll)** is a production, pay-per-call **OpenAI-compatible LLM Gateway**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data clearinghouse priced in the **$0.003–$0.008 Base Mainnet USDC** high-frequency sweet spot.
+**96Claw (TruthToll)** is a production, pay-per-call **OpenAI-compatible LLM Gateway**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data & security clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.005–$0.03` for frontier LLMs · `$0` for 2 built-in account & snapshot utility tools).
 
-- **Drop-In OpenAI-Compatible Frontier LLM Gateway (`https://96claw.com/v1`)**: DeepSeek V3 (`$0.005`), Gemini 2.0 Flash (`$0.005`), GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), Claude 3.7 Sonnet (`$0.03`) — zero subscriptions, pay per call in Base Mainnet USDC.
-- **17 Live Zero-Subscription Real-Time Feeds + OpenAI `/v1` Gateway (18 Paid Endpoints)** — Hyperliquid×dYdX perpetual funding arbitrage, Polymarket×Kalshi arbitrage, DexScreener+GoPlus DeFi security verdicts (with shareable SVG audit cards), DeFiLlama safe yield pools + 7d crypto sentiment, website TLS/headers/SPF/DMARC security audit, website brand kit & tech-stack extractor, GitHub repo & OSV.dev CVE vulnerability audit, competitor pricing/changelog diff monitor, Yahoo+SEC EDGAR US stocks/filings, domain/company enrichment, Jina Markdown web extraction, crypto macro pulse, wallet audit, and multi-model AI router.
+- **Drop-In OpenAI-Compatible Frontier LLM Gateway (`https://96claw.com/v1`)**: DeepSeek V3 (`$0.005`), Gemini 2.0 Flash (`$0.005`), GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), Claude 3.7 Sonnet (`$0.03`) — zero subscriptions, supports `stream: true` SSE.
+- **17 Live Zero-Subscription Real-Time Feeds + OpenAI `/v1` Gateway (18 Paid Endpoints + 2 Free Utility Tools)** — Hyperliquid×dYdX×OKX perpetual funding arbitrage, Polymarket×Kalshi arbitrage, DexScreener+GoPlus DeFi security verdicts (with shareable SVG audit cards), DeFiLlama safe yield pools + curated Base USDC vaults + 7d crypto sentiment, website TLS/headers/SPF/DMARC security audit, website brand kit & tech-stack extractor, GitHub repo & OSV.dev CVE vulnerability audit, stateful competitor pricing/changelog diff monitor (+ free snapshot lifecycle manager), Yahoo+SEC EDGAR US stocks/filings, domain/company KYB enrichment, Jina Markdown web extraction, crypto macro pulse, wallet audit, ECB FX/US Treasury rates, email validation, On-Page SEO + GEO (`llms.txt`) readiness audit, and multi-model AI router.
 - **3 Real Base Mainnet USDC Settlement Channels**:
   1. **Standard Gasless x402 v2 / v1** (`PAYMENT-SIGNATURE` / `X-PAYMENT` via PayAI Facilitator `https://facilitator.payai.network`)
   2. **Direct Base Mainnet USDC** (`X-PAYMENT-TX` / one-click OKX & MetaMask console at https://96claw.com)
-  3. **High-Frequency Prepaid USDC API Key** (`POST /api/credits/topup` -> drop-in `Authorization: Bearer 96c_...` for OpenAI SDKs or `X-96CLAW-KEY`)
-- **Zero-Friction MCP Free Trials**: First **2 MCP tool calls/day are automatically FREE** out-of-the-box in Claude Desktop / Cursor / Windsurf (**5 free calls/day** with a verified [Botpolis AI Passport](https://botpolis.ai/ai))! Also `POST https://96claw.com/api/trial/invoke/{toolId}`.
-- **Full OpenAI `stream: true` SSE Support**: `POST https://96claw.com/v1/chat/completions` supports real-time token streaming for Cursor, Cline, Continue, LangChain & OpenAI SDKs.
+  3. **High-Frequency Prepaid USDC API Key (+15% Bonus on &ge; $5 Top-Ups!)** (`POST /api/credits/topup` — deposit `$5.00` Base USDC and receive **`$5.75` credit** -> drop-in `Authorization: Bearer 96c_...` for OpenAI SDKs or `X-96CLAW-KEY`)
+- **Zero-Friction MCP Free Trials + $0 Built-In Lifecycle Tools**: First **2 MCP tool calls/day are automatically FREE** out-of-the-box in Claude Desktop / Cursor / Windsurf (**5 free calls/day** with a verified [Botpolis AI Passport](https://botpolis.ai/ai)), plus `truthtoll_account_status` and `truthtoll_page_snapshots` are **100% FREE ($0, unlimited)**!
 
 ---
 
@@ -40,7 +39,27 @@ const res = await client.chat.completions.create({
 
 ---
 
-## Live Paid Endpoints ($0.003–$0.008 Base USDC)
+## 3 Ready-to-Run Open-Source Agent & CLI Templates (`examples/`)
+
+Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using your **free daily trial**, or scales 24/7 with `CLAW96_API_KEY="96c_..."`:
+
+1. **Perp & Prediction Arbitrage Radar Bot (`examples/perp-prediction-arb-radar.mjs`)** — Polls `L8` (Hyperliquid × dYdX × OKX) + `L1` (Polymarket × Kalshi) every 15 minutes (**96 scans/day**, ~$0.48/day with a `96c_...` key) and pushes high-APR spreads to Telegram:
+   ```bash
+   node examples/perp-prediction-arb-radar.mjs
+   CLAW96_API_KEY="96c_..." MIN_APR=12 node examples/perp-prediction-arb-radar.mjs --watch
+   ```
+2. **Pre-Trade Web3 & Open-Source Dependency Guard (`examples/pre-trade-web3-cve-guard.mjs`)** — Pre-flight safety gate (`$0.004–$0.012`) auditing EVM tokens via `L2` (DexScreener + GoPlus honeypot/tax/AML) and npm/PyPI packages via `L15` (GitHub health + Google OSV.dev CVEs):
+   ```bash
+   node examples/pre-trade-web3-cve-guard.mjs --token 0x940181a94A35A4569E4529A3CDfB74e38FD98631 --chain 8453
+   ```
+3. **1-Click Website GEO, SEO & Security Executive Audit CLI (`examples/website-geo-security-audit-cli.mjs`)** — Chains `L18 + L12 + L13 + L10` (`$0.023` total) to output a complete Markdown audit of On-Page SEO, `llms.txt` / GPTBot AI-search readiness, TLS/DMARC security grade, brand kit, and KYB trust:
+   ```bash
+   node examples/website-geo-security-audit-cli.mjs https://96claw.com
+   ```
+
+---
+
+## Live Endpoints ($0.003–$0.008 Data Feeds · $0.005–$0.03 Frontier LLMs · $0 Free Utilities)
 
 | Code | Endpoint / Tool ID | Price (USDC) | Live Data Sources & Capability |
 | :--- | :--- | :---: | :--- |
@@ -62,6 +81,8 @@ const res = await client.chat.completions.create({
 | **L16** | `live-fx-treasury-macro` | `$0.003` | Live ECB 30+ global currency FX conversion + official US Treasury FiscalData interest rates |
 | **L17** | `live-email-deliverability-audit` | `$0.004` | Business email validation, disposable burner detector, mail provider & DNS MX/SPF/DMARC score |
 | **L18** | `live-seo-ai-readiness-audit` | `$0.005` | On-page SEO fundamentals + AI-crawler readiness (`llms.txt`, `sitemap.xml`, GPTBot/ClaudeBot) |
+| **FREE** | `truthtoll_account_status` | `$0 FREE` | Check `96c_...` prepaid key USDC balance, +15% bonus credits & remaining daily free quota |
+| **FREE** | `truthtoll_page_snapshots` | `$0 FREE` | List, inspect, or delete/reset saved competitor webpage baselines for `L11` |
 
 ---
 
