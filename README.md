@@ -6,6 +6,8 @@
 [![OpenAI Gateway](https://img.shields.io/badge/OpenAI_Gateway-v1%2Fchat%2Fcompletions-8b5cf6)](https://96claw.com/v1/models)
 [![Protocol](https://img.shields.io/badge/Protocol-MCP_%2B_x402_v2-38bdf8)](https://96claw.com/mcp)
 [![Settlement](https://img.shields.io/badge/Settlement-Base_Mainnet_USDC-f59e0b)](https://basescan.org/address/0xededb0cabe7f5dfeaac1aa3f99a5899b2927094b)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fuxuefei1015-96claw-mcp-130a3b7d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fuxuefei1015-96claw-mcp-130a3b7d)
+
 
 **96Claw (TruthToll)** is a production, pay-per-call **OpenAI-compatible LLM Gateway**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data clearinghouse priced in the **$0.003–$0.008 Base Mainnet USDC** high-frequency sweet spot.
 
