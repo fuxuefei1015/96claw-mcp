@@ -7,7 +7,7 @@
 
 > Real-time USD conversion rates across EUR, GBP, JPY, CNY, CHF, CAD, AUD and 25+ global currencies alongside official US Treasury FiscalData average interest rates. Pay-per-call API at $0.003 Base USDC.
 
-- **Snapshot Timestamp**: `2026-12-28T08:03:14.123Z`
+- **Snapshot Timestamp**: `2026-12-28T08:03:55.233Z`
 - **Live Programmatic API**: `POST https://96claw.com/api/x402/invoke/live-fx-treasury-macro` ($0.003 USDC Base USDC)
 - **3-in-1 Quant Bundle [W1]**: `POST https://96claw.com/api/x402/invoke/live-quant-alpha-bundle` ($0.012 Base USDC)
 - **Remote MCP Server**: `POST https://96claw.com/mcp` (first 2 calls/day FREE)

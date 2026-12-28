@@ -7,12 +7,12 @@
 
 > Real-time Polymarket Gamma and Kalshi regulated prediction market scanner tracking top 24h volume markets, orderbook bid-ask spreads, and cross-venue probability gaps. API & MCP access for $0.005 Base USDC.
 
-- **Snapshot Timestamp**: `2026-12-28T08:03:12.099Z`
+- **Snapshot Timestamp**: `2026-12-28T08:03:54.846Z`
 - **Live Programmatic API**: `POST https://96claw.com/api/x402/invoke/live-polymarket-arb` ($0.005 USDC Base USDC)
 - **3-in-1 Quant Bundle [W1]**: `POST https://96claw.com/api/x402/invoke/live-quant-alpha-bundle` ($0.012 Base USDC)
 - **Remote MCP Server**: `POST https://96claw.com/mcp` (first 2 calls/day FREE)
 
-### Top Live Polymarket Active Orderbooks (Fetched 2026-12-28T08:03:12.099Z)
+### Top Live Polymarket Active Orderbooks (Fetched 2026-12-28T08:03:54.846Z)
 | Event | Implied Odds | 24h Volume | Liquidity | Spread |
 | :--- | :--- | :---: | :---: | :---: |
 | US strike on Cuba by December 31? | Yes: 99.95% / No: 0.05% | $1,396,888 | $400,986 | 0.1% |
