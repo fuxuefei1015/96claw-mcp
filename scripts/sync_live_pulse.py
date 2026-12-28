@@ -18,7 +18,7 @@ BASE_URL = "https://96claw.com"
 BOARDS = [
     ("perp-funding-arbitrage.md", "hyperliquid-dydx-okx-funding-rates", "Hyperliquid × dYdX v4 × OKX Perpetual Funding Arbitrage (L8)"),
     ("polymarket-kalshi-radar.md", "polymarket-kalshi-live-odds", "Polymarket × Kalshi Live Prediction Odds & Volume Surges (L1)"),
-    ("base-usdc-yield-vaults.md", "base-usdc-defi-yield-vaults", "Base Mainnet Safe USDC DeFi Yield Vaults (L14)"),
+    ("base-usdc-yield-vaults.md", "base-usdc-defi-yield-leaderboard", "Base Mainnet Safe USDC DeFi Yield Vaults (L14)"),
     ("global-fx-us-treasury.md", "global-fx-us-treasury-rates", "ECB Global FX & Official US Treasury Rates (L16)"),
 ]
 

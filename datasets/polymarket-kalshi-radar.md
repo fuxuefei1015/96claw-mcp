@@ -1,7 +1,7 @@
-<!-- Auto-synced from https://96claw.com/pulse/polymarket-kalshi-live-odds.md at 2026-12-28 08:03 UTC · License: CC BY 4.0 -->
+<!-- Auto-synced from https://96claw.com/pulse/polymarket-kalshi-live-odds.md at 2026-12-28 08:04 UTC · License: CC BY 4.0 -->
 > **Live Interactive Leaderboard**: https://96claw.com/pulse/polymarket-kalshi-live-odds  
 > **Programmatic API & Free Daily Trial**: https://96claw.com · **Remote MCP**: `https://96claw.com/mcp`  
-> **Last Synced**: `2026-12-28 08:03 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
+> **Last Synced**: `2026-12-28 08:04 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
 
 # Live Polymarket × Kalshi Prediction Market Odds, Liquidity & Volume Surge Radar
 
