@@ -10,6 +10,17 @@
 [![fuxuefei1015/96claw-mcp MCP server](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp)
 [![96Claw MCP connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp)
 
+### ⚡ 1-Click Zero-Install Setup (No `npm` Required)
+
+[![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click_Install_MCP-10b981?style=for-the-badge)](cursor://anysphere.cursor-deeplink/mcp/install?name=96claw&config=eyJ1cmwiOiJodHRwczovLzk2Y2xhdy5jb20vbWNwIn0%3D)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-1--Click_Install_MCP-2563eb?style=for-the-badge)](vscode:mcp/install?%7B%22name%22%3A%2296claw%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2F96claw.com%2Fmcp%22%7D)
+[![Add to Claude](https://img.shields.io/badge/Claude-Add_Custom_Connector-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=96Claw&connectorUrl=https%3A%2F%2F96claw.com%2Fmcp)
+
+```bash
+# Claude Code 1-Line Remote Setup:
+claude mcp add --transport http 96claw https://96claw.com/mcp
+```
+
 
 **96Claw (V10.0)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
 
