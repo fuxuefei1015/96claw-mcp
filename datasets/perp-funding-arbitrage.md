@@ -1,7 +1,7 @@
-<!-- Auto-synced from https://96claw.com/pulse/hyperliquid-dydx-okx-funding-rates.md at 2026-12-28 08:05 UTC · License: CC BY 4.0 -->
+<!-- Auto-synced from https://96claw.com/pulse/hyperliquid-dydx-okx-funding-rates.md at 2026-12-28 08:06 UTC · License: CC BY 4.0 -->
 > **Live Interactive Leaderboard**: https://96claw.com/pulse/hyperliquid-dydx-okx-funding-rates  
 > **Programmatic API & Free Daily Trial**: https://96claw.com · **Remote MCP**: `https://96claw.com/mcp`  
-> **Last Synced**: `2026-12-28 08:05 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
+> **Last Synced**: `2026-12-28 08:06 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
 
 # Live Perpetual Funding Rate & Cross-Venue Arbitrage Leaderboard (Hyperliquid × dYdX × OKX)
 
