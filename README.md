@@ -7,6 +7,8 @@
 [![Protocol](https://img.shields.io/badge/Protocol-MCP_%2B_x402_v2-38bdf8)](https://96claw.com/mcp)
 [![Settlement](https://img.shields.io/badge/Settlement-Base_Mainnet_USDC-f59e0b)](https://basescan.org/address/0xededb0cabe7f5dfeaac1aa3f99a5899b2927094b)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fuxuefei1015-96claw-mcp-130a3b7d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fuxuefei1015-96claw-mcp-130a3b7d)
+[![fuxuefei1015/96claw-mcp MCP server](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp)
+[![96Claw MCP connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp)
 
 
 **96Claw (V10.0)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
@@ -113,6 +115,17 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
   }
 }
 ```
+
+## Glama MCP Server Listing & Online Inspector
+
+You can inspect **96Claw (`fuxuefei1015/96claw-mcp`)** on Glama before installing anything locally:
+
+<a href="https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp/badges/card.svg" alt="96Claw MCP Server on Glama" />
+</a>
+
+- Browse all 21 live tools, input schemas, and check the server's quality & security score on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp) and [Glama Remote MCP Connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp).
+- Test the server online directly in your browser using the [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Discovery & Machine-Readable Endpoints
 
