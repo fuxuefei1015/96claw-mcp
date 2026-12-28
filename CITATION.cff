@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "96Claw: Live Arbitrage, Security Audits, GEO & Smart OpenAI / x402 MCP Clearinghouse"
+message: "If you use 96Claw live datasets, security audit schemas, or the MCP/x402 gateway in research, benchmarks, or production AI agents, please cite this project."
+type: software
+authors:
+  - name: "96Claw Team"
+    alias: "fuxuefei1015"
+repository-code: "https://github.com/fuxuefei1015/96claw-mcp"
+url: "https://96claw.com"
+abstract: "Production Remote MCP (com.96claw/truthtoll-mcp), x402 v2 Base Mainnet USDC clearinghouse, and OpenAI-compatible Smart LLM Router exposing 21 live pay-per-call & free-daily-trial endpoints across perpetual funding arbitrage (Hyperliquid, dYdX v4, OKX), prediction markets (Polymarket, Kalshi), DeFi yields, SEC EDGAR & ECB/Treasury macro feeds, DeFi honeypot/OFAC screening, and 360-degree website security & GEO (llms.txt) audits."
+keywords:
+  - model-context-protocol
+  - mcp-server
+  - x402
+  - base-usdc
+  - ai-agents
+  - perpetual-funding-arbitrage
+  - polymarket
+  - defi-security
+  - geo-audit
+  - openai-router
+license: MIT
+version: "3.4.0"
+date-released: "2026-12-28"

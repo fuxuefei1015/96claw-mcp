@@ -1,0 +1,36 @@
+name: Daily Live Pulse Open Datasets Sync (CC BY 4.0)
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-datasets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync 4 live CC BY 4.0 market & macro datasets from 96claw.com
+        run: python3 scripts/sync_live_pulse.py
+
+      - name: Commit & push updated snapshots
+        run: |
+          git config user.name "96claw-bot"
+          git config user.email "ops@96claw.com"
+          git add datasets/ README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(datasets): daily CC BY 4.0 live pulse sync from 96claw.com"
+            git push
+          fi

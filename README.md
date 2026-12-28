@@ -127,6 +127,16 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 }
 ```
 
+<!-- LIVE_PULSE_START -->
+### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2026-12-28 08:03 UTC`)
+
+| Live Benchmark Dataset | GitHub Snapshot | Interactive Web Board |
+| :--- | :--- | :--- |
+| Hyperliquid × dYdX v4 × OKX Perpetual Funding Arbitrage (L8) | [`datasets/perp-funding-arbitrage.md`](./datasets/perp-funding-arbitrage.md) | [Live Pulse ↗](https://96claw.com/pulse/hyperliquid-dydx-okx-funding-rates) |
+| Polymarket × Kalshi Live Prediction Odds & Volume Surges (L1) | [`datasets/polymarket-kalshi-radar.md`](./datasets/polymarket-kalshi-radar.md) | [Live Pulse ↗](https://96claw.com/pulse/polymarket-kalshi-live-odds) |
+| ECB Global FX & Official US Treasury Rates (L16) | [`datasets/global-fx-us-treasury.md`](./datasets/global-fx-us-treasury.md) | [Live Pulse ↗](https://96claw.com/pulse/global-fx-us-treasury-rates) |
+<!-- LIVE_PULSE_END -->
+
 ## Glama MCP Server Listing & Online Inspector
 
 You can inspect **96Claw (`fuxuefei1015/96claw-mcp`)** on Glama before installing anything locally:
