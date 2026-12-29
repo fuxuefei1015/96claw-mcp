@@ -2,7 +2,8 @@
 
 [![Live Workbench](https://img.shields.io/badge/Live_Workbench-96claw.com-10b981)](https://96claw.com)
 [![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-com.96claw%2Ftruthtoll--mcp-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=96claw)
-[![402index Verified](https://img.shields.io/badge/402index.io-18_Verified_Endpoints-16a34a)](https://402index.io)
+[![402index Verified](https://img.shields.io/badge/402index.io-21_Verified_Endpoints-16a34a)](https://402index.io)
+[![Verified Listings](https://img.shields.io/badge/Verified_Listings-96claw.com%2Flisted-0ea5e9)](https://96claw.com/listed)
 [![OpenAI Gateway](https://img.shields.io/badge/OpenAI_Gateway-v1%2Fchat%2Fcompletions-8b5cf6)](https://96claw.com/v1/models)
 [![Protocol](https://img.shields.io/badge/Protocol-MCP_%2B_x402_v2-38bdf8)](https://96claw.com/mcp)
 [![Settlement](https://img.shields.io/badge/Settlement-Base_Mainnet_USDC-f59e0b)](https://basescan.org/address/0xededb0cabe7f5dfeaac1aa3f99a5899b2927094b)
@@ -22,7 +23,17 @@ claude mcp add --transport http 96claw https://96claw.com/mcp
 ```
 
 
-**96Claw (V10.0)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
+**96Claw (V11.2)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
+
+### 🔥 Top 3 Most-Requested Live Tools (Try Free Now · Start from `$1` QR)
+
+| Tool ID | Code | Unit Price | `$1` Starter Gets | `$5` (+15% Bonus = `$5.75`) Gets | Live Sandbox |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **`live-fx-treasury-macro`** | `L16` | `$0.003` | **333 calls** | **1,916 calls** | [Test Live Free ↗](https://96claw.com/tools/ecb-fx-rates-us-treasury-macro-api) |
+| **`live-quant-alpha-bundle`** | `W1` | `$0.012` | **83 calls** | **479 calls** | [Test Live Free ↗](https://96claw.com/tools/quant-arbitrage-yield-macro-bundle) |
+| **`live-brand-kit-extractor`** | `L13` | `$0.005` | **200 calls** | **1,150 calls** | [Test Live Free ↗](https://96claw.com/tools/brand-kit-logo-colors-extractor-api) |
+
+> 🌱 **Zero-Plugin `$1` Starter QR (3s Auto-Claim)**: https://96claw.com/?topup=1 · ⚡ **`$5` → `$5.75` (+15% Bonus)**: https://96claw.com/?topup=5 · 🎁 **Free `$5.75` Builder Credits Thread**: [Discussions #2 ↗](https://github.com/fuxuefei1015/96claw-mcp/discussions/2)
 
 - **Drop-In OpenAI-Compatible Smart LLM Router (`https://96claw.com/v1`)**:
   - **`model: "free"` (`$0` Free Starter Tier)**: **10 free calls/day/IP** — zero signup, wallet, or credit card required, supports `stream: true` SSE.
@@ -128,7 +139,7 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 ```
 
 <!-- LIVE_PULSE_START -->
-### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2026-12-28 08:06 UTC`)
+### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2026-12-28 08:05 UTC`)
 
 | Live Benchmark Dataset | GitHub Snapshot | Interactive Web Board |
 | :--- | :--- | :--- |
@@ -151,7 +162,8 @@ You can inspect **96Claw (`fuxuefei1015/96claw-mcp`)** on Glama before installin
 
 ## Discovery & Machine-Readable Endpoints
 
-- **Web Console & On-Chain Ledger**: https://96claw.com
+- **Web Console & On-Chain Ledger**: https://96claw.com (Chinese Hub: https://96claw.com/zh)
+- **Official Directory & Trust Verification Wall**: https://96claw.com/listed (`https://96claw.com/listed.md`)
 - **OpenAI Models Catalog**: https://96claw.com/v1/models
 - **MCP Endpoint**: https://96claw.com/mcp
 - **OpenAPI 3.1 Spec**: https://96claw.com/openapi.json
