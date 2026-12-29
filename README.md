@@ -139,7 +139,7 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 ```
 
 <!-- LIVE_PULSE_START -->
-### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2026-12-28 08:05 UTC`)
+### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2026-12-29 11:57 UTC`)
 
 | Live Benchmark Dataset | GitHub Snapshot | Interactive Web Board |
 | :--- | :--- | :--- |
