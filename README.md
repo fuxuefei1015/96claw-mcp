@@ -23,7 +23,15 @@ claude mcp add --transport http 96claw https://96claw.com/mcp
 ```
 
 
-**96Claw (V11.2)** is a production, pay-per-call **OpenAI-compatible Smart LLM Router**, **Model Context Protocol (MCP)** server, and **x402 v2** real-time data, security & executive workflow clearinghouse settled in **Base Mainnet USDC** (`$0.003–$0.008` for 17 live data/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.03` Smart Cost-Aware LLMs · `$0` for 3 built-in discovery, account & snapshot utility tools).
+**96Claw (V12.0)** is a production, zero-subscription **OpenAI-compatible Smart LLM & Live Web-Search (`:online`) Router**, **Model Context Protocol (MCP)** server, **24/7 Cloud Watchdog (`/watchdog`)**, and **x402 v2** real-time quant arbitrage & security clearinghouse (`$0.003–$0.008` for 18 live data/search/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.007` `auto` / `auto-online` Smart Cost-Aware LLMs · `$0` for 4 built-in discovery, account, snapshot & watchdog setup utility tools).
+
+### 🚀 New in V12.0 (`96claw-mcp@3.6.0`)
+- **Local OpenAI Cost-Saver Proxy (`--proxy`)**: Run `CLAW96_API_KEY=96c_... npx -y 96claw-mcp --proxy` to launch a local `http://127.0.0.1:9640/v1` gateway for OpenClaw, Cursor, Cline, or Python scripts (`model="free"` $0/day, `model="auto"` saves 80%–88%, `model="auto-online"` grounds answers in real-time web & news search with `citations`).
+- **Real-Time Multi-Engine Web & Breaking News Search (`L7: live-google-search-pro`, `$0.005/call`)**: Instant structured organic web + live news search without $49/mo SERP subscriptions (includes 3 free trials/day).
+- **1-Line Open-Source Quant Funding Arbitrage & 24/7 Watchdog Bot (`/quant-bot`)**:
+  ```bash
+  curl -fsSL https://96claw.com/downloads/96claw-quant-bot.mjs -o bot.mjs && node bot.mjs
+  ```
 
 ### 🔥 Top 3 Most-Requested Live Tools (Try Free Now · Start from `$1` QR)
 
@@ -108,7 +116,8 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 | **L4** | `live-crypto-macro-pulse` | `$0.003` | Live CoinGecko multi-asset quotes + Alternative.me Crypto Fear & Greed Index |
 | **L5** | `live-wallet-portfolio-audit` | `$0.005` | Live Base + Ethereum ETH/USDC balances, GoPlus risk check + shareable SVG audit card |
 | **L6** | `live-ai-llm-router` | `$0.006` | Pay-per-call frontier LLM inference (DeepSeek / Gemini / GPT / Claude) |
-| **L8** | `live-perp-funding-arb` | `$0.005` | Hyperliquid × dYdX v4 170+ perpetual markets funding carry APR & cross-venue spreads |
+| **L7** | `live-google-search-pro` | `$0.005` | Real-time multi-engine organic web & breaking news structured SERP search (no monthly subscription) |
+| **L8** | `live-perp-funding-arb` | `$0.005` | Hyperliquid × dYdX v4 × OKX 170+ perpetual markets funding carry APR & cross-venue spreads |
 | **L9** | `live-us-stock-sec` | `$0.008` | Yahoo Finance real-time US equity quote + official SEC.gov EDGAR 10-K/10-Q/8-K filings |
 | **L10** | `live-domain-enrich` | `$0.008` | Live DNS/MX/SPF mail provider detection, RDAP domain age, HTTPS metadata & GoPlus anti-phishing |
 | **L11** | `live-page-diff-monitor` | `$0.008` | Automated competitor pricing-page & changelog snapshot diff monitor (line-level changes) |
@@ -122,6 +131,7 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 | **FREE** | `truthtoll_smart_discover` | `$0 FREE` | Progressive natural-language intent & max-budget tool discovery (`GET /api/tools/search`) |
 | **FREE** | `truthtoll_account_status` | `$0 FREE` | Check `96c_...` prepaid key USDC balance, +15% bonus credits & remaining daily free quota |
 | **FREE** | `truthtoll_page_snapshots` | `$0 FREE` | List, inspect, or delete/reset saved competitor webpage baselines for `L11` |
+| **FREE** | `truthtoll_watchdog_alerts` | `$0 Setup` | Create, list, test, or pause 24/7 Cloud Watchdog alerts pushed to Telegram / Discord / Slack / Feishu / Webhook |
 
 ---
 

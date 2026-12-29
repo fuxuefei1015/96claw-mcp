@@ -1,7 +1,7 @@
 {
   "name": "96claw-mcp",
-  "version": "3.3.0",
-  "description": "96Claw Live AI Data, 3 Executive Workflow Bundles, Smart OpenAI /v1 Router ($0 Free Tier + Auto Cost Saver) & Web3/Web Security MCP Server (21 pay-per-call Base USDC endpoints + 3 free utility tools)",
+  "version": "3.6.0",
+  "description": "96Claw Remote MCP Bridge, Local OpenAI Smart Cost-Saver Proxy (--proxy, $0 Free Tier + auto 80% Saver + auto-online Live Web Search) & Quant Funding Arbitrage CLI (22 pay-per-call x402 endpoints + 4 free tools)",
   "type": "module",
   "bin": {
     "96claw-mcp": "./mcp-bridge.mjs"
