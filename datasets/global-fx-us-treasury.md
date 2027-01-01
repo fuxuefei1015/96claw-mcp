@@ -1,13 +1,13 @@
-<!-- Auto-synced from https://96claw.com/pulse/global-fx-us-treasury-rates.md at 2026-12-31 11:53 UTC · License: CC BY 4.0 -->
+<!-- Auto-synced from https://96claw.com/pulse/global-fx-us-treasury-rates.md at 2027-01-01 12:06 UTC · License: CC BY 4.0 -->
 > **Live Interactive Leaderboard**: https://96claw.com/pulse/global-fx-us-treasury-rates  
 > **Programmatic API & Free Daily Trial**: https://96claw.com · **Remote MCP**: `https://96claw.com/mcp`  
-> **Last Synced**: `2026-12-31 11:53 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
+> **Last Synced**: `2027-01-01 12:06 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
 
 # Live European Central Bank FX Reference Rates & Official US Treasury Interest Rates
 
 > Real-time USD conversion rates across EUR, GBP, JPY, CNY, CHF, CAD, AUD and 25+ global currencies alongside official US Treasury FiscalData average interest rates. Pay-per-call API at $0.003 Base USDC.
 
-- **Snapshot Timestamp**: `2026-12-31T11:53:06.661Z`
+- **Snapshot Timestamp**: `2027-01-01T12:06:52.934Z`
 - **Live Programmatic API**: `POST https://96claw.com/api/x402/invoke/live-fx-treasury-macro` ($0.003 USDC Base USDC)
 - **3-in-1 Quant Bundle [W1]**: `POST https://96claw.com/api/x402/invoke/live-quant-alpha-bundle` ($0.012 Base USDC)
 - **Remote MCP Server**: `POST https://96claw.com/mcp` (first 2 calls/day FREE)
@@ -15,16 +15,16 @@
 ### ECB Live FX Rates (Base: $100 USD · Fetched undefined)
 | Pair | Rate | $100 USD Equivalent |
 | :--- | :---: | :---: |
-| **USD/AUD** | 1.5448 | 154.48 AUD |
-| **USD/CAD** | 1.4441 | 144.41 CAD |
-| **USD/CHF** | 0.86911 | 86.911 CHF |
-| **USD/CNY** | 6.6621 | 666.21 CNY |
-| **USD/EUR** | 0.94366 | 94.366 EUR |
-| **USD/GBP** | 0.78747 | 78.747 GBP |
-| **USD/HKD** | 7.8416 | 784.16 HKD |
-| **USD/JPY** | 162.53 | 16253 JPY |
-| **USD/KRW** | 1333.4 | 133340 KRW |
-| **USD/SGD** | 1.3023 | 130.23 SGD |
+| **USD/AUD** | 1.5427 | 154.27 AUD |
+| **USD/CAD** | 1.4434 | 144.34 CAD |
+| **USD/CHF** | 0.87 | 87 CHF |
+| **USD/CNY** | 6.6665 | 666.65 CNY |
+| **USD/EUR** | 0.94473 | 94.473 EUR |
+| **USD/GBP** | 0.78696 | 78.696 GBP |
+| **USD/HKD** | 7.8432 | 784.32 HKD |
+| **USD/JPY** | 162.6 | 16260 JPY |
+| **USD/KRW** | 1328.35 | 132835 KRW |
+| **USD/SGD** | 1.3032 | 130.32 SGD |
 
 ### Official US Treasury Rates
 - **Treasury Bills**: 4.101% (2026-11-30)
