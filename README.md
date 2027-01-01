@@ -11,6 +11,8 @@
 [![fuxuefei1015/96claw-mcp MCP server](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp)
 [![96Claw MCP connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp)
 
+> 🌐 **Official Website & Live Workbench**: [https://96claw.com](https://96claw.com) · 🤖 **Zero-Dependency Quant Arbitrage Bot**: [https://96claw.com/quant-bot](https://96claw.com/quant-bot) · ⏰ **24/7 Cloud Watchdog Alerts**: [https://96claw.com/watchdog](https://96claw.com/watchdog) · 🔌 **Remote MCP Quickstart (`25 Tools`)**: [https://96claw.com/mcp](https://96claw.com/mcp) · 📊 **Pay-Per-Call Benchmarks**: [https://96claw.com/guides](https://96claw.com/guides)
+
 ### ⚡ 1-Click Zero-Install Setup (No `npm` Required)
 
 [![Install in Cursor](https://img.shields.io/badge/Cursor-1--Click_Install_MCP-10b981?style=for-the-badge)](cursor://anysphere.cursor-deeplink/mcp/install?name=96claw&config=eyJ1cmwiOiJodHRwczovLzk2Y2xhdy5jb20vbWNwIn0%3D)
@@ -23,15 +25,15 @@ claude mcp add --transport http 96claw https://96claw.com/mcp
 ```
 
 
-**96Claw (V12.0)** is a production, zero-subscription **OpenAI-compatible Smart LLM & Live Web-Search (`:online`) Router**, **Model Context Protocol (MCP)** server, **24/7 Cloud Watchdog (`/watchdog`)**, and **x402 v2** real-time quant arbitrage & security clearinghouse (`$0.003–$0.008` for 18 live data/search/audit feeds · `$0.012–$0.018` for 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.007` `auto` / `auto-online` Smart Cost-Aware LLMs · `$0` for 4 built-in discovery, account, snapshot & watchdog setup utility tools).
+**96Claw (V12.1)** is a production, zero-subscription **OpenAI-compatible Smart LLM & Live Web-Search (`auto-online`) Router**, **Model Context Protocol (MCP)** server (**25 tools** = 21 live data/search/security tools + 4 unlimited `$0` utilities), **Open-Source Quant Funding Arbitrage Bot ([96claw.com/quant-bot](https://96claw.com/quant-bot))**, **24/7 Cloud Watchdog ([96claw.com/watchdog](https://96claw.com/watchdog))**, and **x402 v2** Base/Solana USDC clearinghouse (**22 Live APIs**: `$0.003–$0.008` across 18 live data/search/audit feeds · `$0.012–$0.018` across 3 multi-engine workflow bundles `W1–W3` · `$0` Free Starter Tier + `$0.003–$0.007` `auto` / `auto-online` Smart Cost-Aware LLMs).
 
-### 🚀 New in V12.0 (`96claw-mcp@3.6.0`)
-- **Local OpenAI Cost-Saver Proxy (`--proxy`)**: Run `CLAW96_API_KEY=96c_... npx -y 96claw-mcp --proxy` to launch a local `http://127.0.0.1:9640/v1` gateway for OpenClaw, Cursor, Cline, or Python scripts (`model="free"` $0/day, `model="auto"` saves 80%–88%, `model="auto-online"` grounds answers in real-time web & news search with `citations`).
-- **Real-Time Multi-Engine Web & Breaking News Search (`L7: live-google-search-pro`, `$0.005/call`)**: Instant structured organic web + live news search without $49/mo SERP subscriptions (includes 3 free trials/day).
-- **1-Line Open-Source Quant Funding Arbitrage & 24/7 Watchdog Bot (`/quant-bot`)**:
+### 🚀 Highlights in V12.1 (`96claw-mcp@3.6.0`)
+- **1-Line Open-Source Quant Funding Arbitrage Bot ([https://96claw.com/quant-bot](https://96claw.com/quant-bot)) & 24/7 Cloud Watchdog ([https://96claw.com/watchdog](https://96claw.com/watchdog))**:
   ```bash
   curl -fsSL https://96claw.com/downloads/96claw-quant-bot.mjs -o bot.mjs && node bot.mjs
   ```
+- **Local OpenAI Cost-Saver Proxy (`--proxy`)**: Run `CLAW96_API_KEY=96c_... npx -y 96claw-mcp --proxy` to launch a local `http://127.0.0.1:9640/v1` gateway for OpenClaw, Cursor, Cline, or Python scripts (`model="free"` $0/day, `model="auto"` saves 80%–88%, `model="auto-online"` grounds answers in real-time web & news search with `citations`).
+- **Real-Time Multi-Engine Web & Breaking News Search (`L7: live-google-search-pro`, `$0.005/call`)**: Instant structured organic web + live news search at [https://96claw.com/tools/realtime-web-news-search-api](https://96claw.com/tools/realtime-web-news-search-api) without $49–$75+/mo SERP subscriptions (includes 3 free trials/day).
 
 ### 🔥 Top 3 Most-Requested Live Tools (Try Free Now · Start from `$1` QR)
 
@@ -45,14 +47,14 @@ claude mcp add --transport http 96claw https://96claw.com/mcp
 
 - **Drop-In OpenAI-Compatible Smart LLM Router (`https://96claw.com/v1`)**:
   - **`model: "free"` (`$0` Free Starter Tier)**: **10 free calls/day/IP** — zero signup, wallet, or credit card required, supports `stream: true` SSE.
-  - **`model: "auto"` (`$0.003–$0.005` Smart Cost-Aware Router)**: Automatically routes lightweight extraction/Q&A to Gemini 2.0 Flash (`$0.003`) and coding/quant/tool-calling tasks to DeepSeek V3 (`$0.005`) — **saving 80%–88% vs GPT-4o**! Also supports GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), and Claude 3.7 Sonnet (`$0.03`).
+  - **`model: "auto"` (`$0.003–$0.005` Smart Cost-Aware Router) & `model: "auto-online"` (`$0.005–$0.007` Live Web Citations)**: `auto` routes lightweight extraction/Q&A to Gemini 2.0 Flash (`$0.003`) and coding/quant/tool-calling tasks to DeepSeek V3 (`$0.005`) — **saving 80%–88% vs GPT-4o**; `auto-online` adds live multi-engine web/news grounding with verified URL `citations`! Also supports GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), and Claude 3.7 Sonnet (`$0.03`).
 - **Progressive `$0` Smart Tool Discovery (`truthtoll_smart_discover`)**: Query `GET https://96claw.com/api/tools/search?q=arbitrage` or run `npx -y github:fuxuefei1015/96claw-mcp --discover "arbitrage"` to find exact tool IDs and prices on demand without context-window bloat.
-- **17 Live Zero-Subscription Real-Time Feeds + OpenAI `/v1` Gateway (18 Paid Endpoints + 3 Free Utility Tools)** — Hyperliquid×dYdX×OKX perpetual funding arbitrage, Polymarket×Kalshi arbitrage, DexScreener+GoPlus+OFAC DeFi security verdicts (with shareable SVG audit cards), DeFiLlama safe yield pools + curated Base USDC vaults + 7d crypto sentiment, website TLS/headers/SPF/DMARC security audit, website brand kit & tech-stack extractor, GitHub repo & OSV.dev CVE vulnerability audit, stateful competitor pricing/changelog diff monitor (+ free snapshot lifecycle manager), Yahoo+SEC EDGAR US stocks/filings, domain/company KYB enrichment, Jina Markdown web extraction, crypto macro pulse, wallet audit, ECB FX/US Treasury rates, email validation, On-Page SEO + GEO (`llms.txt`) readiness audit, and multi-model AI router.
+- **21 Live Zero-Subscription x402 Feeds + OpenAI `/v1` Gateway (22 Live APIs; 25 Remote MCP Tools incl. 4 Free `$0` Utilities)** — Hyperliquid×dYdX×OKX perpetual funding arbitrage, Polymarket×Kalshi arbitrage, real-time web & news SERP search (`L7`), 3 multi-engine workflow bundles (`W1–W3`), DexScreener+GoPlus+OFAC DeFi security verdicts (with shareable SVG audit cards), DeFiLlama safe yield pools + curated Base USDC vaults + 7d crypto sentiment, website TLS/headers/SPF/DMARC security audit, website brand kit & tech-stack extractor, GitHub repo & OSV.dev CVE vulnerability audit, stateful competitor pricing/changelog diff monitor (+ free snapshot lifecycle manager), Yahoo+SEC EDGAR US stocks/filings, domain/company KYB enrichment, Jina Markdown web extraction, crypto macro pulse, wallet audit, ECB FX/US Treasury rates, email validation, On-Page SEO + GEO (`llms.txt`) readiness audit, and multi-model AI router.
 - **3 Real Base Mainnet USDC & Voucher Settlement Channels**:
   1. **Standard Gasless x402 v2 / v1** (`PAYMENT-SIGNATURE` / `X-PAYMENT` via PayAI Facilitator `https://facilitator.payai.network`)
   2. **Direct Base Mainnet USDC** (`X-PAYMENT-TX` / one-click OKX & MetaMask console or 0-fee CEX Base withdrawal at https://96claw.com)
   3. **High-Frequency Prepaid USDC API Key (+15% Bonus on &ge; $5 Top-Ups & Voucher Redemption)** (`POST /api/credits/topup` — deposit `$5.00` Base USDC and receive **`$5.75` credit**, or redeem a `96V-...` voucher at `POST /api/credits/redeem` -> drop-in `Authorization: Bearer 96c_...` or `X-96CLAW-KEY`)
-- **Zero-Friction Free Daily Quotas + Clean `.md` Mirrors**: Enjoy **3 free Web/REST live queries/day**, **10 free `model="free"` LLM calls/day**, and **2 free MCP tool calls/day** out-of-the-box in Claude Desktop / Cursor / Windsurf. All 3 utility tools (`truthtoll_smart_discover`, `truthtoll_account_status`, `truthtoll_page_snapshots`) are **100% FREE ($0, unlimited)**, and every HTML page exposes a clean `.md` Markdown mirror (`/index.md`, `/tools.md`, `/tools/{slug}.md`, `/pulse.md`, `/guides.md`)!
+- **Zero-Friction Free Daily Quotas + Clean `.md` Mirrors**: Enjoy **3 free Web/REST live queries/day**, **10 free `model="free"` LLM calls/day**, and **2 free MCP tool calls/day** out-of-the-box in Claude Desktop / Cursor / Windsurf. All **4 utility tools** (`truthtoll_smart_discover`, `truthtoll_account_status`, `truthtoll_page_snapshots`, `truthtoll_watchdog_alerts`) are **100% FREE ($0, unlimited)**, and every HTML page exposes a clean `.md` Markdown mirror (`/index.md`, `/quant-bot.md`, `/watchdog.md`, `/tools.md`, `/tools/{slug}.md`, `/pulse.md`, `/guides.md`)!
 
 ---
 
@@ -167,17 +169,19 @@ You can inspect **96Claw (`fuxuefei1015/96claw-mcp`)** on Glama before installin
   <img width="380" height="200" src="https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp/badges/card.svg" alt="96Claw MCP Server on Glama" />
 </a>
 
-- Browse all 21 live tools, input schemas, and check the server's quality & security score on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp) and [Glama Remote MCP Connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp).
+- Browse all 25 MCP tools (21 live + 4 free `$0` utilities), input schemas, and check the server's quality & security score on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/fuxuefei1015/96claw-mcp) and [Glama Remote MCP Connector](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp).
 - Test the server online directly in your browser using the [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Discovery & Machine-Readable Endpoints
 
 - **Web Console & On-Chain Ledger**: https://96claw.com (Chinese Hub: https://96claw.com/zh)
+- **Open-Source Quant Funding Arbitrage Bot**: https://96claw.com/quant-bot (`https://96claw.com/downloads/96claw-quant-bot.mjs`)
+- **24/7 Cloud Watchdog Alert Sentinel**: https://96claw.com/watchdog (`https://96claw.com/watchdog.md`)
 - **Official Directory & Trust Verification Wall**: https://96claw.com/listed (`https://96claw.com/listed.md`)
 - **OpenAI Models Catalog**: https://96claw.com/v1/models
-- **MCP Endpoint**: https://96claw.com/mcp
+- **MCP Endpoint & Server Card**: https://96claw.com/mcp · https://96claw.com/mcp.json
 - **OpenAPI 3.1 Spec**: https://96claw.com/openapi.json
-- **x402 Discovery & Bazaar Catalog**: https://96claw.com/.well-known/x402 · https://96claw.com/.well-known/x402-bazaar.json
+- **x402, Payment & MPP Manifests**: https://96claw.com/.well-known/x402 · https://96claw.com/.well-known/payment-manifest · https://96claw.com/.well-known/mpp · https://96claw.com/agents.txt
 - **API Catalog**: https://96claw.com/.well-known/api-catalog
 - **Google A2A Agent Card**: https://96claw.com/.well-known/agent.json · https://96claw.com/.well-known/agent-card.json
 - **MCP Server Card**: https://96claw.com/.well-known/mcp/server-card.json
