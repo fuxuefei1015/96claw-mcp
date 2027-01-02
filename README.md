@@ -33,7 +33,7 @@ claude mcp add --transport http 96claw https://96claw.com/mcp
   ```bash
   curl -fsSL https://96claw.com/downloads/96claw-quant-bot.mjs -o bot.mjs && node bot.mjs
   ```
-- **Local OpenAI Cost-Saver Proxy (`--proxy`)**: Run `CLAW96_API_KEY=96c_... npx -y 96claw-mcp --proxy` to launch a local `http://127.0.0.1:9640/v1` gateway for OpenClaw, Cursor, Cline, or Python scripts (`model="free"` $0/day, `model="auto"` saves 80%–88%, `model="auto-online"` grounds answers in real-time web & news search with `citations`).
+- **Local OpenAI Cost-Saver Proxy (`--proxy`)**: Run `CLAW96_API_KEY=96c_... npx -y github:fuxuefei1015/96claw-mcp --proxy` to launch a local `http://127.0.0.1:9640/v1` gateway for OpenClaw, Cursor, Cline, or Python scripts (`model="free"` $0/day, `model="auto"` saves 80%–88%, `model="auto-online"` grounds answers in real-time web & news search with `citations`).
 - **Real-Time Multi-Engine Web & Breaking News Search (`L7: live-google-search-pro`, `$0.005/call`)**: Instant structured organic web + live news search at [https://96claw.com/tools/realtime-web-news-search-api](https://96claw.com/tools/realtime-web-news-search-api) without $49–$75+/mo SERP subscriptions (includes 3 free trials/day).
 
 ### 🔥 Top 3 Most-Requested Live Tools (Try Free Now · Start from `$1` QR)
@@ -155,7 +155,7 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 ```
 
 <!-- LIVE_PULSE_START -->
-### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2027-01-01 12:06 UTC`)
+### 📊 Daily Auto-Synced Open Datasets (CC BY 4.0 · Updated `2027-01-02 09:54 UTC`)
 
 | Live Benchmark Dataset | GitHub Snapshot | Interactive Web Board |
 | :--- | :--- | :--- |
@@ -163,6 +163,7 @@ Zero dependencies (Node.js 18+ built-in `fetch`). Each runs out-of-the-box using
 | Polymarket × Kalshi Live Prediction Odds & Volume Surges (L1) | [`datasets/polymarket-kalshi-radar.md`](./datasets/polymarket-kalshi-radar.md) | [Live Pulse ↗](https://96claw.com/pulse/polymarket-kalshi-live-odds) |
 | Base Mainnet Safe USDC DeFi Yield Vaults (L14) | [`datasets/base-usdc-yield-vaults.md`](./datasets/base-usdc-yield-vaults.md) | [Live Pulse ↗](https://96claw.com/pulse/base-usdc-defi-yield-leaderboard) |
 | ECB Global FX & Official US Treasury Rates (L16) | [`datasets/global-fx-us-treasury.md`](./datasets/global-fx-us-treasury.md) | [Live Pulse ↗](https://96claw.com/pulse/global-fx-us-treasury-rates) |
+| Open-Source AI Velocity & Fake-Star Detector Radar (L20) | [`datasets/open-source-ai-velocity-radar.md`](./datasets/open-source-ai-velocity-radar.md) | [Live Pulse ↗](https://96claw.com/pulse/open-source-ai-velocity-radar) |
 <!-- LIVE_PULSE_END -->
 
 ## Glama MCP Server Listing & Online Inspector

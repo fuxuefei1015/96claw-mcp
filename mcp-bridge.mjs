@@ -2,10 +2,10 @@
 /**
  * 96Claw Zero-Dependency Remote MCP Bridge + Local OpenAI/Search Cost-Saver Proxy + Quant CLI (v3.7.0)
  * - Out-of-the-box MCP stdio bridge: first 2 live MCP calls/day FREE + 4 unlimited $0 utility tools!
- * - Local ClawRouter-style OpenAI Proxy: `npx -y 96claw-mcp --proxy` -> http://127.0.0.1:9640/v1
+ * - Local ClawRouter-style OpenAI Proxy: `npx -y github:fuxuefei1015/96claw-mcp --proxy` -> http://127.0.0.1:9640/v1
  *   ($0 Free LLM tier + `auto` 80% cost-saver router + `auto-online` live web search citations)
- * - Instant Live Arbitrage Scan: `npx -y 96claw-mcp --quant`
- * - Quick Tool Discovery: `npx -y 96claw-mcp --discover "funding arbitrage"`
+ * - Instant Live Arbitrage Scan: `npx -y github:fuxuefei1015/96claw-mcp --quant`
+ * - Quick Tool Discovery: `npx -y github:fuxuefei1015/96claw-mcp --discover "funding arbitrage"`
  */
 import http from 'node:http';
 import readline from 'node:readline';
@@ -26,10 +26,10 @@ if (argv.includes('--help') || argv.includes('-h')) {
     `96Claw Remote MCP Bridge, Local OpenAI Smart Router Proxy & Quant CLI (v${VERSION})`,
     '',
     'Usage:',
-    '  npx -y 96claw-mcp                         # Start MCP JSON-RPC 2.0 stdio bridge (Claude/Cursor/Cline)',
-    '  npx -y 96claw-mcp --proxy [--port 9640]   # Start local OpenAI-compatible cost-saver proxy (/v1)',
-    '  npx -y 96claw-mcp --quant                 # Run live Hyperliquid x dYdX x OKX funding arbitrage scan',
-    '  npx -y 96claw-mcp --discover "arbitrage"  # Search 24 live tools & USDC prices ($0 FREE)',
+    '  npx -y github:fuxuefei1015/96claw-mcp                         # Start MCP JSON-RPC 2.0 stdio bridge (Claude/Cursor/Cline)',
+    '  npx -y github:fuxuefei1015/96claw-mcp --proxy [--port 9640]   # Start local OpenAI-compatible cost-saver proxy (/v1)',
+    '  npx -y github:fuxuefei1015/96claw-mcp --quant                 # Run live Hyperliquid x dYdX x OKX funding arbitrage scan',
+    '  npx -y github:fuxuefei1015/96claw-mcp --discover "arbitrage"  # Search 24 live tools & USDC prices ($0 FREE)',
     '',
     'Environment Variables:',
     '  CLAW96_API_KEY      Optional 96c_... prepaid key ($1 starter or $5 -> $5.75 +15% bonus at https://96claw.com)',
@@ -104,7 +104,7 @@ if (argv.includes('--proxy') || argv[0] === 'proxy') {
       const respHeaders = { 'Access-Control-Allow-Origin': '*' };
       const ct = upRes.headers.get('content-type');
       if (ct) respHeaders['Content-Type'] = ct;
-      for (const h of ['x-96claw-routed-model', 'x-96claw-routing-mode', 'x-96claw-savings-pct', 'x-96claw-paid-usdc', 'x-96claw-remaining-usdc']) {
+      for (const h of ['x-96claw-routed-model', 'x-96claw-routing-mode', 'x-96claw-savings-pct', 'x-96claw-paid-usdc', 'x-96claw-remaining-usdc', 'x-96claw-low-balance-topup']) {
         const val = upRes.headers.get(h);
         if (val) respHeaders[h] = val;
       }

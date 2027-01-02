@@ -1,30 +1,30 @@
-<!-- Auto-synced from https://96claw.com/pulse/polymarket-kalshi-live-odds.md at 2027-01-01 12:06 UTC · License: CC BY 4.0 -->
+<!-- Auto-synced from https://96claw.com/pulse/polymarket-kalshi-live-odds.md at 2027-01-02 09:54 UTC · License: CC BY 4.0 -->
 > **Live Interactive Leaderboard**: https://96claw.com/pulse/polymarket-kalshi-live-odds  
 > **Programmatic API & Free Daily Trial**: https://96claw.com · **Remote MCP**: `https://96claw.com/mcp`  
-> **Last Synced**: `2027-01-01 12:06 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
+> **Last Synced**: `2027-01-02 09:54 UTC` · **Data License**: CC BY 4.0 (attribution to [96Claw.com](https://96claw.com))
 
 # Live Polymarket × Kalshi Prediction Market Odds, Liquidity & Volume Surge Radar
 
 > Real-time Polymarket Gamma and Kalshi regulated prediction market scanner tracking top 24h volume markets, orderbook bid-ask spreads, and cross-venue probability gaps. API & MCP access for $0.005 Base USDC.
 
-- **Snapshot Timestamp**: `2027-01-01T11:18:16.794Z`
+- **Snapshot Timestamp**: `2027-01-02T09:27:17.831Z`
 - **Live Programmatic API**: `POST https://96claw.com/api/x402/invoke/live-polymarket-arb` ($0.005 USDC Base USDC)
 - **3-in-1 Quant Bundle [W1]**: `POST https://96claw.com/api/x402/invoke/live-quant-alpha-bundle` ($0.012 Base USDC)
 - **Remote MCP Server**: `POST https://96claw.com/mcp` (first 2 calls/day FREE)
 
-### Top Live Polymarket Active Orderbooks (Fetched 2027-01-01T11:18:16.794Z)
+### Top Live Polymarket Active Orderbooks (Fetched 2027-01-02T09:27:17.831Z)
 | Event | Implied Odds | 24h Volume | Liquidity | Spread |
 | :--- | :--- | :---: | :---: | :---: |
-| US x Iran effective ceasefire continues through December 31, 2026? | Yes: 0.15% / No: 99.85% | $2,694,088 | $366,531 | 0.1% |
-| Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | Yes: 91.5% / No: 8.5% | $902,185 | $1,419,899 | 1% |
-| Israel x Iran ceasefire continues through January 1, 2027? | Yes: 94% / No: 6% | $501,159 | $130,384 | 0.6% |
-| Will China invade Taiwan by December 31, 2027? | Yes: 9.5% / No: 90.5% | $416,543 | $763,625 | 1% |
-| Israel x Iran ceasefire continues through January 2, 2027? | Yes: 82.5% / No: 17.5% | $400,796 | $56,089 | 1% |
-| Cuban regime falls by January 31, 2027? | Yes: 2.25% / No: 97.75% | $332,566 | $258,306 | 0.1% |
-| Will Tom Cotton win the 2028 US Presidential Election? | Yes: 0.15% / No: 99.85% | $282,644 | $554,303 | 0.1% |
-| Will Roma finish last in UCL league phase? | Yes: 0.15% / No: 99.85% | $269,038 | $3,102 | 0.1% |
-| Will there be no change in Fed interest rates after the January 2027 meeting? | Yes: 7.5% / No: 92.5% | $264,827 | $933,319 | 1% |
-| Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | Yes: 1% / No: 99% | $259,024 | $313,783 | 0.2% |
+| Israel x Iran ceasefire continues through January 1, 2027? | Yes: 98.5% / No: 1.5% | $5,824,893 | $134,393 | 0.2% |
+| US x Iran effective ceasefire continues through December 31, 2026? | Yes: 0.05% / No: 99.95% | $5,511,451 | $3,126,641 | 0.1% |
+| Iran leadership change by January 31, 2027? | Yes: 72.8% / No: 27.2% | $1,853,594 | $88,194 | 0.4% |
+| Will the US confirm that aliens exist before 2027? | Yes: 0.05% / No: 99.95% | $960,785 | $741,426 | 0.1% |
+| Will China invade Taiwan by December 31, 2027? | Yes: 8.5% / No: 91.5% | $795,936 | $1,021,175 | 1% |
+| Cuban regime falls by January 31, 2027? | Yes: 2.9% / No: 97.1% | $687,976 | $227,266 | 0.2% |
+| Will the Iranian regime fall by March 31, 2027? | Yes: 6.6% / No: 93.4% | $621,301 | $286,673 | 0.8% |
+| Iran leadership change by December 31, 2027? | Yes: 86% / No: 14% | $510,765 | $99,198 | 2% |
+| Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | Yes: 0.25% / No: 99.75% | $504,250 | $1,080,169 | 0.1% |
+| Iran leadership change by June 30, 2027? | Yes: 85% / No: 15% | $395,644 | $88,486 | 2% |
 
 ## Automate This Feed in Your AI Agent
 ```bash

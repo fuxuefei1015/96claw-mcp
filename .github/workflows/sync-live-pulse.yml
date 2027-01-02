@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Sync 4 live CC BY 4.0 market & macro datasets from 96claw.com
+      - name: Sync 5 live CC BY 4.0 market, macro & open-source datasets from 96claw.com
         run: python3 scripts/sync_live_pulse.py
 
       - name: Commit & push updated snapshots

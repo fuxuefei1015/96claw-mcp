@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Zero-dependency daily sync of 96Claw's 4 live CC BY 4.0 market, yield & macro datasets
+Zero-dependency daily sync of 96Claw's 5 live CC BY 4.0 market, yield, macro & open-source velocity datasets
 from https://96claw.com/pulse/*.md into datasets/ and README.md.
 """
 import json
@@ -20,6 +20,7 @@ BOARDS = [
     ("polymarket-kalshi-radar.md", "polymarket-kalshi-live-odds", "Polymarket × Kalshi Live Prediction Odds & Volume Surges (L1)"),
     ("base-usdc-yield-vaults.md", "base-usdc-defi-yield-leaderboard", "Base Mainnet Safe USDC DeFi Yield Vaults (L14)"),
     ("global-fx-us-treasury.md", "global-fx-us-treasury-rates", "ECB Global FX & Official US Treasury Rates (L16)"),
+    ("open-source-ai-velocity-radar.md", "open-source-ai-velocity-radar", "Open-Source AI Velocity & Fake-Star Detector Radar (L20)"),
 ]
 
 
@@ -44,7 +45,7 @@ def main():
     except Exception:
         overview = {}
 
-    tool_count = len(overview.get("products", [])) or 21
+    tool_count = len(overview.get("products", [])) or 24
     summary_rows = []
 
     for filename, slug, label in BOARDS:
