@@ -1,7 +1,7 @@
 {
   "name": "96claw-mcp",
-  "version": "3.6.0",
-  "description": "96Claw Remote MCP Bridge, Local OpenAI Smart Cost-Saver Proxy (--proxy, $0 Free Tier + auto 80% Saver + auto-online Live Web Search) & Quant Funding Arbitrage CLI (22 pay-per-call x402 endpoints + 4 free tools)",
+  "version": "3.7.0",
+  "description": "96Claw Remote MCP Bridge (28 MCP tools = 24 live + 4 free $0), Local OpenAI Smart Cost-Saver Proxy (--proxy, $0 Free Tier + auto 80% Saver + auto-online Live Web Search) & Quant Arbitrage CLI (25 Live APIs incl. Solana RugCheck, OSS Fake-Star & 4-Model GEO Radar)",
   "type": "module",
   "bin": {
     "96claw-mcp": "./mcp-bridge.mjs"

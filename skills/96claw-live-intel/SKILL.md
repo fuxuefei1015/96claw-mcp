@@ -6,17 +6,17 @@ description: Pre-trade Web3 token honeypot/AML & npm/PyPI CVE guard, Hyperliquid
 # 96Claw Live Intelligence, Pre-Trade Guard & GEO Audit Skill
 
 Use this skill whenever an AI agent or developer needs:
-1. **Pre-Trade & Pre-Install Safety Checks**: Verify an EVM token/address for honeypots, taxes & AML sanctions (`live-four-in-one-verdict`, `$0.008`) or screen a GitHub repo & npm/PyPI package for OSV.dev CVEs (`live-github-cve-audit`, `$0.004`) before executing.
+1. **Pre-Trade & Pre-Install Safety Checks**: Verify an EVM token/address for honeypots, taxes & AML sanctions (`live-four-in-one-verdict`, `$0.008`), audit a Solana SPL/Token-2022 mint via RugCheck + GoPlus (`live-solana-token-shield`, `$0.006`), expose GitHub fake-star repos against weekly npm/PyPI downloads (`live-oss-velocity-radar`, `$0.005`), or screen a GitHub repo & npm/PyPI package for OSV.dev CVEs (`live-github-cve-audit`, `$0.004`) before executing.
 2. **Quant & Prediction Arbitrage**: Scan 170+ Hyperliquid × dYdX v4 × OKX Swap perpetual funding spreads (`live-perp-funding-arb`, `$0.005`), Polymarket × Kalshi prediction surges (`live-polymarket-arb`, `$0.005`), or curated Base USDC DeFiLlama vaults (`live-defi-yield-sentiment`, `$0.005`).
-3. **Website GEO (AI Search Readiness), Security & B2B Intel**: Audit `llms.txt` / GPTBot / On-Page SEO (`live-seo-ai-readiness-audit`, `$0.005`), TLS/HSTS/SPF/DMARC (`live-web-security-audit`, `$0.005`), visual brand kits (`live-brand-kit-extractor`, `$0.005`), domain KYB (`live-domain-enrich`, `$0.008`), corporate email deliverability (`live-email-deliverability-audit`, `$0.004`), or stateful pricing diffs (`live-page-diff-monitor`, `$0.008`).
-4. **Zero-Card Multi-LLM Inference**: Call DeepSeek V3 (`$0.005`), Gemini 2.0 Flash (`$0.005`), GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), or Claude 3.7 Sonnet (`$0.03`) via `POST https://96claw.com/v1/chat/completions` (`stream: true` supported).
+3. **Live Web Search, 4-Model GEO Brand Radar & B2B Security**: Execute real-time web & breaking news search (`live-google-search-pro`, `$0.005`), audit AI brand recommendations across Perplexity, DeepSeek, Gemini & Llama (`live-geo-brand-visibility`, `$0.06`), audit `llms.txt` / GPTBot / On-Page SEO (`live-seo-ai-readiness-audit`, `$0.005`), TLS/HSTS/SPF/DMARC (`live-web-security-audit`, `$0.005`), visual brand kits (`live-brand-kit-extractor`, `$0.005`), domain KYB (`live-domain-enrich`, `$0.008`), corporate email deliverability (`live-email-deliverability-audit`, `$0.004`), or stateful pricing diffs (`live-page-diff-monitor`, `$0.008`).
+4. **Zero-Card Multi-LLM Inference**: Call `model="free"` (`$0`, 10/day), `model="auto"` (`$0.003–$0.005` Smart Router), `model="auto-online"` (`$0.005–$0.007` live web citations), DeepSeek V3 (`$0.005`), Gemini 2.0 Flash (`$0.003`), GPT-4o Mini (`$0.006`), Claude 3.5 Haiku (`$0.01`), GPT-4o (`$0.025`), or Claude 3.7 Sonnet (`$0.03`) via `POST https://96claw.com/v1/chat/completions` (`stream: true` supported).
 
 ## Free Daily Live Trials (Zero Wallet Required)
 
 - **OpenAI `/v1/chat/completions` (`model: "free"`)**: **10 free LLM calls/day/IP** (SSE streaming supported).
 - **Web & REST (`POST https://96claw.com/api/trial/invoke/{toolId}`)**: **3 free live queries/day/IP** across all live data, security, and `W1–W3` workflow bundle endpoints.
 - **MCP (`https://96claw.com/mcp`)**: First **2 live calls/day FREE** out of the box.
-- **$0 Built-In Utility Tools**: `truthtoll_smart_discover` (`GET https://96claw.com/api/tools/search`), `truthtoll_account_status` (`GET https://96claw.com/api/account/status`), and `truthtoll_page_snapshots` (`GET/POST/DELETE https://96claw.com/api/snapshots`) are always **100% FREE**.
+- **$0 Built-In Utility Tools**: `truthtoll_smart_discover` (`GET https://96claw.com/api/tools/search`), `truthtoll_account_status` (`GET https://96claw.com/api/account/status`), `truthtoll_page_snapshots` (`GET/POST/DELETE https://96claw.com/api/snapshots`), and `truthtoll_watchdog_alerts` (`https://96claw.com/watchdog`) are always **100% FREE**.
 
 ```bash
 curl -sS -X POST https://96claw.com/api/trial/invoke/live-perp-funding-arb \

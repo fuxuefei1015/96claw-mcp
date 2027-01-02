@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 96Claw Zero-Dependency Remote MCP Bridge + Local OpenAI/Search Cost-Saver Proxy + Quant CLI (v3.6.0)
+ * 96Claw Zero-Dependency Remote MCP Bridge + Local OpenAI/Search Cost-Saver Proxy + Quant CLI (v3.7.0)
  * - Out-of-the-box MCP stdio bridge: first 2 live MCP calls/day FREE + 4 unlimited $0 utility tools!
  * - Local ClawRouter-style OpenAI Proxy: `npx -y 96claw-mcp --proxy` -> http://127.0.0.1:9640/v1
  *   ($0 Free LLM tier + `auto` 80% cost-saver router + `auto-online` live web search citations)
@@ -10,7 +10,7 @@
 import http from 'node:http';
 import readline from 'node:readline';
 
-const VERSION = '3.6.0';
+const VERSION = '3.7.0';
 const REMOTE_URL = process.env.MCP_REMOTE_URL || 'https://96claw.com/mcp';
 const BASE_ORIGIN = REMOTE_URL.replace(/\/mcp\/?$/, '');
 const PREPAID_KEY = process.env.CLAW96_API_KEY || process.env.X_96CLAW_KEY || '';
@@ -29,7 +29,7 @@ if (argv.includes('--help') || argv.includes('-h')) {
     '  npx -y 96claw-mcp                         # Start MCP JSON-RPC 2.0 stdio bridge (Claude/Cursor/Cline)',
     '  npx -y 96claw-mcp --proxy [--port 9640]   # Start local OpenAI-compatible cost-saver proxy (/v1)',
     '  npx -y 96claw-mcp --quant                 # Run live Hyperliquid x dYdX x OKX funding arbitrage scan',
-    '  npx -y 96claw-mcp --discover "arbitrage"  # Search 22 live tools & USDC prices ($0 FREE)',
+    '  npx -y 96claw-mcp --discover "arbitrage"  # Search 24 live tools & USDC prices ($0 FREE)',
     '',
     'Environment Variables:',
     '  CLAW96_API_KEY      Optional 96c_... prepaid key ($1 starter or $5 -> $5.75 +15% bonus at https://96claw.com)',

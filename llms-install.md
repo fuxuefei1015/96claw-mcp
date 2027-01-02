@@ -6,7 +6,7 @@ This guide is designed for **Cline**, **Roo Code**, **Claude Code**, **Cursor**,
 
 ## Option 1 (Recommended — Instant Zero-Clone Remote Streamable HTTP)
 
-96Claw hosts a production **Streamable HTTP MCP JSON-RPC 2.0** endpoint at `https://96claw.com/mcp` (no local build, no API key required to start: includes **3 unlimited `$0` utility tools** + **2 free live data/security calls per day** out of the box).
+96Claw hosts a production **Streamable HTTP MCP JSON-RPC 2.0** endpoint at `https://96claw.com/mcp` (no local build, no API key required to start: **28 MCP tools** = 24 live tools + **4 unlimited `$0` utility tools** + **2 free live data/security calls per day** out of the box).
 
 Add `"96claw"` directly to `cline_mcp_settings.json` (or your MCP client config):
 
@@ -20,7 +20,8 @@ Add `"96claw"` directly to `cline_mcp_settings.json` (or your MCP client config)
       "autoApprove": [
         "truthtoll_smart_discover",
         "truthtoll_account_status",
-        "truthtoll_page_snapshots"
+        "truthtoll_page_snapshots",
+        "truthtoll_watchdog_alerts"
       ]
     }
   }
@@ -58,7 +59,8 @@ git clone https://github.com/fuxuefei1015/96claw-mcp.git
       "autoApprove": [
         "truthtoll_smart_discover",
         "truthtoll_account_status",
-        "truthtoll_page_snapshots"
+        "truthtoll_page_snapshots",
+        "truthtoll_watchdog_alerts"
       ]
     }
   }
